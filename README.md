@@ -39,7 +39,7 @@ A modern chatbot web app built with React and Vite, featuring multi-conversation
 
    ```sh
    npm install
-   npm create vite@lates
+   npm create vite@latest
    ```
 
    - 🗑️ Remove the default `assets` folder and `app.css` files.
